@@ -1,0 +1,52 @@
+.cardSuperior{
+    background-color: #b4cde4;
+    padding: 10px;
+    border-radius: 18px;
+    box-shadow: 0px 0px 3px 3px #05004d;
+}
+.titulo{
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0 !important;
+    padding: 0;
+    color: #0f015e;
+}
+.subtitulo{
+    font-size: 22px;
+    font-weight: 300;
+    margin: 0;
+    padding: 15px;
+    span{font-weight:bold;}
+}
+.card-info{
+    background-color:#b4cde4 ;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 3px 3px #05004d;
+}
+.texto-card{
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f015e;
+    margin-bottom: 15px;
+}
+.numero-card{
+    font-size: 15px;
+    font-weight: bold;
+    color: #0f015e;
+    margin-bottom: 15px;
+}
+.destaque-card{
+    font-size: 15px;
+    font-weight: 700;
+    color: #0f015e;
+    margin-bottom: 15px;
+}
+.info-spinner{
+    font-size: 15px;
+    font-weight: 700;
+    color: #0f015e;
+    margin-bottom: 15px;
+    text-align: center;
+    position: relative;
+}

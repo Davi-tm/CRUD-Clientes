@@ -1,0 +1,25 @@
+<!-- 3 Configurar interface de Login -->
+
+<!-- Criar uma div para desabilitar imagem em MOBILE -->
+<!-- Para interfaces menores display=none -->
+ <!-- Para interfaces maiores, display exibe e bloqueia -->
+<div class="area-login-background d-none d-md-block"></div>
+
+<!-- div para a area de login -->
+
+<div class="area-form">
+    <form action="">
+        <!-- titulo do form -->
+    <h1 class="titulo"> CRUD de CLIENTES</h1>
+    <!-- subtitulo do form -->
+    <h2 class="subtitulo">Gestão de Clientes</h2>
+    <input [(ngModel)]="userName" [ngModelOptions]="{standalone: true}" 
+    type="text" class="input-form" placeholder="Digite seu usuário">
+    <input type="password" class="input-form" placeholder="Digite sua Senha">
+    <div class="btn-area">
+    <app-button  txtButton="ACESSAR" (click)="login()"></app-button>
+    </div>
+</form>
+
+<p class="footer">© 2026 - Desenvolvido por Davi SA - Todos os direitos reservados</p>
+</div>
